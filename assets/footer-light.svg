@@ -1,0 +1,61 @@
+<svg width="900" height="96" viewBox="0 0 900 96" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Animated gradient wave footer — Matic Štucin">
+  <defs>
+    <clipPath id="footerClipLight">
+      <rect x="1" y="1" width="898" height="94" rx="16" />
+    </clipPath>
+
+    <linearGradient id="waveGradBackLight" x1="0" y1="0" x2="1800" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8b5cf6" />
+      <stop offset="25%" stop-color="#0ea5e9" />
+      <stop offset="50%" stop-color="#8b5cf6" />
+      <stop offset="75%" stop-color="#0ea5e9" />
+      <stop offset="100%" stop-color="#8b5cf6" />
+    </linearGradient>
+
+    <linearGradient id="waveGradFrontLight" x1="0" y1="0" x2="1800" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7c3aed" />
+      <stop offset="25%" stop-color="#0284c7" />
+      <stop offset="50%" stop-color="#7c3aed" />
+      <stop offset="75%" stop-color="#0284c7" />
+      <stop offset="100%" stop-color="#7c3aed" />
+    </linearGradient>
+  </defs>
+
+  <style>
+    .mono {
+      font-family: "JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+    .wave-back {
+      animation: driftLeft 14s linear infinite;
+    }
+    .wave-front {
+      animation: driftRight 10s linear infinite;
+    }
+    @keyframes driftLeft {
+      0% { transform: translateX(0px); }
+      100% { transform: translateX(-900px); }
+    }
+    @keyframes driftRight {
+      0% { transform: translateX(-900px); }
+      100% { transform: translateX(0px); }
+    }
+  </style>
+
+  <g clip-path="url(#footerClipLight)">
+    <rect x="1" y="1" width="898" height="94" fill="#f8fafc" />
+
+    <g class="wave-back">
+      <path d="M0 56 C 225 32, 225 80, 450 56 C 675 32, 675 80, 900 56 C 1125 32, 1125 80, 1350 56 C 1575 32, 1575 80, 1800 56 L 1800 100 L 0 100 Z" fill="url(#waveGradBackLight)" fill-opacity="0.18" />
+    </g>
+
+    <g class="wave-front">
+      <path d="M0 68 C 225 86, 225 46, 450 68 C 675 86, 675 46, 900 68 C 1125 86, 1125 46, 1350 68 C 1575 86, 1575 46, 1800 68 L 1800 100 L 0 100 Z" fill="url(#waveGradFrontLight)" fill-opacity="0.32" />
+    </g>
+
+    <text x="450" y="34" text-anchor="middle" class="mono" font-size="11.5" fill="#475569">
+      Thanks for stopping by<tspan fill="#cbd5e1">&#160;&#160;·&#160;&#160;</tspan><tspan fill="#0f172a" font-weight="600">Matic Štucin</tspan><tspan fill="#64748b"> (@CyborneWeb)</tspan>
+    </text>
+  </g>
+
+  <rect x="1" y="1" width="898" height="94" rx="16" stroke="#e2e8f0" stroke-width="1" />
+</svg>
